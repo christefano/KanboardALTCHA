@@ -1,0 +1,12 @@
+<?php
+
+// ALTCHA API credentials.
+// Obtain these from https://altcha.org after creating an account.
+//
+// ALTCHA_SECRET is used server-side to verify challenge responses via the API.
+// ALTCHA_PUBLIC_KEY is embedded in the login page HTML and is safe to expose.
+//
+// Keep ALTCHA_SECRET out of version control.
+
+define('ALTCHA_SECRET', 'your_altcha_secret_key_here');
+define('ALTCHA_PUBLIC_KEY', 'your_altcha_public_key_here');

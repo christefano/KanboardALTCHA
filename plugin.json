@@ -1,0 +1,10 @@
+{
+    "name": "ALTCHA for Kanboard",
+    "description": "Integrates ALTCHA proof-of-work antispam into the Kanboard login form.",
+    "version": "1.1.0",
+    "author": "Christefano Reyes",
+    "license": "GPL-2.0-only",
+    "homepage": "https://github.com/christefano/KanboardALTCHA",
+    "compatible_version": ">=1.2.0",
+    "requires": {}
+}

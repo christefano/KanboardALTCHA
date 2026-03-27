@@ -1,0 +1,21 @@
+{
+    "name": "christefano/KanboardALTCHA",
+    "description": "ALTCHA for Kanboard",
+    "type": "kanboard-plugin",
+    "license": "GPL-2.0-only",
+    "authors": [
+        {
+            "name": "Christefano Reyes",
+            "homepage": "https://github.com/christefano"
+        }
+    ],
+    "homepage": "https://github.com/christefano/KanboardALTCHA",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kanboard\\Plugin\\KanboardALTCHA\\": ""
+        }
+    }
+}
